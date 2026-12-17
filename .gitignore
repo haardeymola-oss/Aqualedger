@@ -1,0 +1,27 @@
+# Gno / Go build outputs
+*.test
+*.out
+/bin/
+/dist/
+
+# gnodev local chain data
+.gnodev/
+gnodev-data/
+*.db
+*.db-shm
+*.db-wal
+
+# Keys and secrets — NEVER commit
+*.mnemonic
+*.key
+*.pem
+gnokey/
+.gnokey/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
