@@ -62,9 +62,11 @@ from the transaction itself rather than a typed-in field, so the whole
 history is auditable by anyone.
 
 The live registry opens populated with an illustrative demo dataset:
-17 water points (16 seeded across 10 countries + 1 registered live in the demo; 9 Working, 4 Needs Repair,
-3 Broken), 8 breakdown reports, 20 water-quality tests (4 failed), and
-2 priced repair proposals. Demo names and coordinates are generic, not
+17 water points (16 seeded across 10 countries + 1 registered live in
+the demo; 9 Working, 4 Needs Repair, 4 Broken), 9 breakdown reports,
+21 water-quality tests (17 passed, 4 failed), 2 priced repair
+proposals, and 100,000 ugnot already contributed to a repair fund
+during the live demo. Demo names and coordinates are generic, not
 real facilities.
 
 ### How it is built
@@ -89,7 +91,10 @@ exactly what a public-health record needs.
 
 ## Pre-submit check (delete before pasting)
 
-- [ ] Live link opens the seeded registry (16 points / 10 countries).
+- [ ] Live link opens the registry (17 points: 16 seeded across
+      10 countries + 1 registered live in the demo; 9 Working,
+      4 Needs Repair, 4 Broken; 9 reports; 21 tests, 4 failed;
+      100,000 ugnot raised).
 - [ ] Repo is public, README renders, live + video links filled in.
 - [ ] Video plays without login and shows the live URL on screen.
 - [ ] No key, mnemonic, or secret anywhere in the repo.

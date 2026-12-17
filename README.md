@@ -219,11 +219,10 @@ complete → point Working, pool 50000 ugnot, 250000 ugnot paid.
 
 ## Roadmap
 
-- **Phase 3 (next):** deploy to the Onyx testnet under the builder's
-  address namespace; call `SeedDemoData` right after deploying so the
-  live registry opens populated; public GitHub repo; demo video
-  recorded against the live deployment; DoraHacks submission
-  (target ~16 Dec 2026; deadline 18 Dec 2026, 02:00 Africa/Lagos).
+- **Done for the Gnome Tavern Hackathon:** deployed and seeded on the
+  Onyx testnet (link above), public GitHub repo, and a live demo that
+  registers a water point, reports a breakdown, logs a water-quality
+  test, and contributes to a repair fund on-chain.
 - **Later:** a companion pure package of water-quality parameter limits
   (e.g. WHO guideline values) so `LogQualityTest` can flag unsafe
   readings automatically; community verification before a repair
